@@ -1,0 +1,11 @@
+bin/
+obj/
+publish/
+dist/
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+tools/cache/
+tools/data/

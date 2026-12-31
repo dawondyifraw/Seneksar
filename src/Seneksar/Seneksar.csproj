@@ -1,0 +1,52 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>Assets\Images\app.ico</ApplicationIcon>
+    <AssemblyName>Seneksar</AssemblyName>
+    <RootNamespace>Seneksar</RootNamespace>
+    <Version>1.2.0</Version>
+    <FileVersion>1.2.0.0</FileVersion>
+    <Product>Seneksar — Ethiopian Orthodox Calendar</Product>
+    <AssemblyTitle>Seneksar — Ethiopian Orthodox Calendar</AssemblyTitle>
+    <Description>A native Windows widget for the Ethiopian Orthodox Tewahedo calendar.</Description>
+    <Company>DataTwinLabs</Company>
+    <Copyright>Copyright (c) 2026 DataTwinLabs (https://datatwinlabs.com)</Copyright>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- UseWindowsForms adds these as global usings; keep WPF types unambiguous. -->
+    <Using Remove="System.Drawing" />
+    <Using Remove="System.Windows.Forms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\Fonts\Inter-Regular.ttf" />
+    <Resource Include="Assets\Fonts\Inter-Medium.ttf" />
+    <Resource Include="Assets\Fonts\Inter-SemiBold.ttf" />
+    <Resource Include="Assets\Fonts\Inter-Bold.ttf" />
+    <Resource Include="Assets\Fonts\SpaceGrotesk-Regular.ttf" />
+    <Resource Include="Assets\Fonts\SpaceGrotesk-Medium.ttf" />
+    <Resource Include="Assets\Fonts\SpaceGrotesk-Bold.ttf" />
+    <Resource Include="Assets\Fonts\NotoSansEthiopic-Regular.ttf" />
+    <Resource Include="Assets\Fonts\NotoSansEthiopic-Medium.ttf" />
+    <Resource Include="Assets\Fonts\NotoSansEthiopic-SemiBold.ttf" />
+    <Resource Include="Assets\Fonts\NotoSansEthiopic-Bold.ttf" />
+    <Resource Include="Assets\Fonts\OFL-Inter.txt" />
+    <Resource Include="Assets\Fonts\OFL-SpaceGrotesk.txt" />
+    <Resource Include="Assets\Fonts\OFL-NotoSansEthiopic.txt" />
+    <Resource Include="Assets\Images\app.ico" />
+    <Resource Include="Assets\Images\app-512.png" />
+    <Resource Include="Assets\Images\icon-art.png" />
+    <EmbeddedResource Include="Assets\Data\synaxarium.json" />
+  </ItemGroup>
+
+</Project>
