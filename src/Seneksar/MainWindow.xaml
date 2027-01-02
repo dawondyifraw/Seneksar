@@ -327,13 +327,20 @@
                             <Border Grid.Row="3" Background="Transparent" BorderBrush="{StaticResource RuleSoftBrush}"
                                     BorderThickness="0,1,0,0" Padding="0,10,0,0" Margin="0,4,0,0">
                                 <Grid>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="Auto"/>
+                                    </Grid.RowDefinitions>
                                     <Grid.ColumnDefinitions>
                                         <ColumnDefinition Width="*"/>
                                         <ColumnDefinition Width="Auto"/>
                                     </Grid.ColumnDefinitions>
-                                    <TextBlock Grid.Column="0" x:Name="FooterCredit" FontSize="10" Foreground="{StaticResource FaintBrush}"
+                                    <TextBlock Grid.Row="0" Grid.ColumnSpan="2" x:Name="FooterDevCredit"
+                                               FontSize="10.5" FontWeight="SemiBold" Foreground="{StaticResource AccentBrightBrush}"
+                                               VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="0,0,0,5"/>
+                                    <TextBlock Grid.Row="1" Grid.Column="0" x:Name="FooterCredit" FontSize="10" Foreground="{StaticResource FaintBrush}"
                                                VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="0,0,8,0"/>
-                                    <Button Grid.Column="1" x:Name="AboutButton" Content="About &amp; sources" HorizontalAlignment="Right"
+                                    <Button Grid.Row="1" Grid.Column="1" x:Name="AboutButton" Content="About &amp; sources" HorizontalAlignment="Right"
                                             Style="{StaticResource LinkButtonStyle}" Click="AboutButton_Click"/>
                                 </Grid>
                             </Border>

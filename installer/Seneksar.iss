@@ -8,7 +8,7 @@
 ; ============================================================================
 
 #define MyAppName "Seneksar"
-#define MyAppVersion "1.2.0"
+#define MyAppVersion "1.2.1"
 #define MyAppPublisher "DataTwinLabs"
 #define MyAppExeName "Seneksar.exe"
 
@@ -19,7 +19,7 @@ AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppVerName={#MyAppName} {#MyAppVersion}
 AppPublisher={#MyAppPublisher}
-VersionInfoVersion=1.2.0.0
+VersionInfoVersion=1.2.1.0
 VersionInfoProductVersion=1.2.0
 VersionInfoProductName={#MyAppName}
 VersionInfoCompany={#MyAppPublisher}

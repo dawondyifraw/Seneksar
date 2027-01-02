@@ -220,6 +220,10 @@ public partial class MainWindow : Window
         SearchHint.Text = Loc.T("Search saints, feasts, synaxarium…", "ቅዱሳን፣ በዓላት፣ ስንክሳር ይፈልጉ…");
         SearchHint.FontFamily = am ? _ethiopicFont : _uiFont;
         SearchBox.FontFamily = am ? _ethiopicFont : _uiFont;
+        FooterDevCredit.Text = Loc.T(
+            "Developed by Daniel Wondyifraw · DataTwinLabs — datatwinlabs.com",
+            "የተዘጋጀው በዳንኤል ወንድይፍራው · DataTwinLabs — datatwinlabs.com");
+        FooterDevCredit.FontFamily = am ? _ethiopicFont : _uiFont;
         FooterCredit.Text = Loc.T("Synaxarium titles: Atrons.et  ·  Computus: Bahire Hasab", "የስንክሳር ርዕሶች፦ Atrons.et  ·  ሥሌት፦ ባሕረ ሐሳብ");
         FooterCredit.FontFamily = am ? _ethiopicFont : _uiFont;
         AboutButton.Content = Loc.T("About & sources", "ስለ መተግበሪያውና ምንጮች");
